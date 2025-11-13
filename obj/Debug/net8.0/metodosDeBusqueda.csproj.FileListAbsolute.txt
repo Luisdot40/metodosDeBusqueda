@@ -1,0 +1,14 @@
+C:\Users\Wander\source\repos\metodosDeBusqueda\bin\Debug\net8.0\metodosDeBusqueda.exe
+C:\Users\Wander\source\repos\metodosDeBusqueda\bin\Debug\net8.0\metodosDeBusqueda.deps.json
+C:\Users\Wander\source\repos\metodosDeBusqueda\bin\Debug\net8.0\metodosDeBusqueda.runtimeconfig.json
+C:\Users\Wander\source\repos\metodosDeBusqueda\bin\Debug\net8.0\metodosDeBusqueda.dll
+C:\Users\Wander\source\repos\metodosDeBusqueda\bin\Debug\net8.0\metodosDeBusqueda.pdb
+C:\Users\Wander\source\repos\metodosDeBusqueda\obj\Debug\net8.0\metodosDeBusqueda.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Wander\source\repos\metodosDeBusqueda\obj\Debug\net8.0\metodosDeBusqueda.AssemblyInfoInputs.cache
+C:\Users\Wander\source\repos\metodosDeBusqueda\obj\Debug\net8.0\metodosDeBusqueda.AssemblyInfo.cs
+C:\Users\Wander\source\repos\metodosDeBusqueda\obj\Debug\net8.0\metodosDeBusqueda.csproj.CoreCompileInputs.cache
+C:\Users\Wander\source\repos\metodosDeBusqueda\obj\Debug\net8.0\metodosDeBusqueda.dll
+C:\Users\Wander\source\repos\metodosDeBusqueda\obj\Debug\net8.0\refint\metodosDeBusqueda.dll
+C:\Users\Wander\source\repos\metodosDeBusqueda\obj\Debug\net8.0\metodosDeBusqueda.pdb
+C:\Users\Wander\source\repos\metodosDeBusqueda\obj\Debug\net8.0\metodosDeBusqueda.genruntimeconfig.cache
+C:\Users\Wander\source\repos\metodosDeBusqueda\obj\Debug\net8.0\ref\metodosDeBusqueda.dll
